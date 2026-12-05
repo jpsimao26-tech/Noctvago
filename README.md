@@ -1,1 +1,1 @@
-
+Baixe o appimage! 
